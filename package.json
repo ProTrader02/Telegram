@@ -1,0 +1,11 @@
+{
+  "name": "protrader-bot",
+  "version": "1.0.0",
+  "main": "protrader_bot_with_token.js",
+  "scripts": {
+    "start": "node protrader_bot_with_token.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0"
+  }
+}
